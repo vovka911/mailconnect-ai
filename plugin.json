@@ -1,0 +1,18 @@
+{
+  "name": "mailconnect-ai",
+  "displayName": "MailConnect.ai — Email (IMAP & SMTP)",
+  "version": "1.10.1",
+  "description": "Connect Gmail, iCloud, Yahoo, Fastmail, Zoho, GMX, AOL, QQ Mail and any corporate IMAP/SMTP mailbox to Antigravity over OAuth 2.1. Search emails, read threads, inspect PDF attachments, create drafts and send verified replies across multiple accounts.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "MailConnect.ai",
+    "url": "https://mailconnect.ai"
+  },
+  "homepage": "https://mailconnect.ai",
+  "repository": "https://github.com/vovka911/mailconnect-ai",
+  "suggestedPrompts": [
+    "Summarize my unread emails from today across all connected mailboxes and list what needs a reply",
+    "Find all invoices and receipts from last month and extract totals into a table",
+    "Read the latest email thread with my supplier and save a polite reply draft"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.mailconnect/mail",
+  "title": "MailConnect.ai — Email, IMAP & SMTP MCP Server (Gmail, iCloud, Yahoo, Fastmail, Zoho)",
+  "description": "Universal IMAP & SMTP email MCP server for Gmail, iCloud, Yahoo, Fastmail, Zoho & custom mailboxes.",
+  "version": "1.10.1",
+  "websiteUrl": "https://mailconnect.ai",
+  "repository": {
+    "url": "https://github.com/vovka911/mailconnect-ai",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://mailconnect.ai/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    },
+    {
+      "src": "https://mailconnect.ai/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mailconnect.ai/mcp"
+    }
+  ]
+}

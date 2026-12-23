@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "mail": {
+      "serverUrl": "https://mailconnect.ai/mcp"
+    }
+  }
+}
