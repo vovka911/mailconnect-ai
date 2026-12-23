@@ -16,6 +16,11 @@
   <a href="https://mailconnect.ai/contact"><strong>Contact</strong></a>
 </p>
 
+<p align="center">
+  <a href="https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=MailConnect.ai&connectorUrl=https%3A%2F%2Fmailconnect.ai%2Fmcp"><img src="https://img.shields.io/badge/Add_to-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Add MailConnect.ai to Claude" /></a>
+  <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.mailconnect/mail"><img src="https://img.shields.io/badge/Official_MCP_Registry-ai.mailconnect%2Fmail-2563eb?style=for-the-badge" alt="Official MCP Registry: ai.mailconnect/mail" /></a>
+</p>
+
 ---
 
 ## Why MailConnect.ai?
